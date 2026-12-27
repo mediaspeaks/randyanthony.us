@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,52 +6,50 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#070b14" />
   <meta name="color-scheme" content="dark" />
-
-  <title>Piety Token &amp; Pay-chain FAQ | Randy Anthony</title>
-  <meta name="description" content="FAQ &amp; Important Notices for the Piety Token &amp; Pay-chain initiative — utility-focused, real-world usage, and risk disclosures." />
-
+  <title>Piety (PTY) FAQ | Randy Anthony, Regional Manager — Eastern Region</title>
+  <script data-goatcounter="https://randyanthony.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <meta name="description" content="Plain answers on Piety (PTY): index, PayWithPiety, CBF exchange opening January 20, 2027, Ambassadors Club Fund conditions, costs, and risks." />
   <link rel="canonical" href="https://randyanthony.us/2026/faq/" />
-
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Piety Token &amp; Pay-chain FAQ" />
-  <meta property="og:description" content="Frequently asked questions + important notices. Start by watching the video." />
+  <meta property="og:title" content="Piety (PTY) FAQ | Randy Anthony, Regional Manager — Eastern Region" />
+  <meta property="og:description" content="Plain answers on Piety (PTY): index, PayWithPiety, CBF exchange opening January 20, 2027, Ambassadors Club Fund conditions, costs, and risks." />
   <meta property="og:url" content="https://randyanthony.us/2026/faq/" />
-
+  <meta property="og:image" content="https://randyanthony.us/2026/og-main.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
-
   <style>
     :root{
       --bg:#070b14;
       --bg2:#0b1220;
+      --surface:rgba(255,255,255,.06);
       --text:#eaf0ff;
-      --muted:rgba(234,240,255,.72);
+      --muted:rgba(234,240,255,.78);
       --border:rgba(255,255,255,.12);
       --accent:#7c3aed;
       --accent3:#3b82f6;
       --warn:#fbbf24;
       --radius:18px;
       --shadow:0 20px 70px rgba(0,0,0,.42);
-      --max:980px;
+      --max:1120px;
     }
+
     *{box-sizing:border-box}
     html,body{height:100%}
     body{
       margin:0;
       font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      font-size:18px;
       color:var(--text);
       background:
         radial-gradient(1200px 800px at 15% -10%, rgba(124,58,237,.45), transparent 60%),
         radial-gradient(900px 700px at 90% 10%, rgba(59,130,246,.16), transparent 60%),
         radial-gradient(900px 800px at 60% 120%, rgba(34,197,94,.14), transparent 55%),
         linear-gradient(180deg, var(--bg), var(--bg2));
-      line-height:1.55;
+      line-height:1.6;
     }
 
     a{color:inherit}
-
-    /* Force email + phone links to white for contrast */
     a[href^="mailto:"], a[href^="tel:"]{
       color:#ffffff !important;
       font-weight:800;
@@ -79,13 +78,14 @@
       transform:rotate(20deg);
     }
     .brand .t{font-weight:800;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .brand .s{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .brand .s{color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+    .actions{display:flex;gap:10px;flex:0 0 auto}
     .btn{
       appearance:none;border:1px solid var(--border);background:rgba(255,255,255,.06);
       color:var(--text);
-      padding:10px 12px;border-radius:999px;
-      font-weight:800;font-size:14px;text-decoration:none;
+      padding:10px 14px;border-radius:999px;
+      font-weight:800;font-size:15px;text-decoration:none;
       display:inline-flex;align-items:center;gap:8px;
       cursor:pointer;transition:transform .14s ease, background .14s ease, border-color .14s ease;
       white-space:nowrap;
@@ -97,6 +97,10 @@
     }
     .btn.ghost{background:transparent}
 
+    .hero{
+      margin-top:18px;
+      display:grid;grid-template-columns:1.08fr .92fr;gap:16px;align-items:start;
+    }
     .card{
       border:1px solid var(--border);
       background:rgba(0,0,0,.22);
@@ -105,274 +109,138 @@
       box-shadow:var(--shadow);
       overflow:hidden;
     }
-    .pad{padding:18px}
+    .pad{padding:22px}
 
     h1{
-      margin:18px 0 10px;
-      font-size:clamp(26px,3.2vw,40px);
+      margin:0 0 10px;
+      font-size:clamp(28px,3.2vw,44px);
       line-height:1.12;
       letter-spacing:-.7px;
     }
-    .lead{margin:0 0 14px;color:var(--muted);max-width:74ch}
-    .stack{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    h2{margin:0 0 10px;font-size:24px;letter-spacing:-.3px}
+    .lead{margin:0 0 14px;color:var(--muted);max-width:70ch}
+    .byline{margin:0 0 14px;font-weight:800}
+    .byline span{color:var(--muted);font-weight:600}
 
-    details{
+    .pillrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+
+    .highlights{
+      margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px;
+    }
+    .hi{
+      display:flex;gap:10px;align-items:flex-start;
       border:1px solid var(--border);
       background:rgba(255,255,255,.05);
-      border-radius:14px;
-      padding:12px 12px;
-      margin:10px 0;
+      border-radius:14px;padding:12px 14px;
     }
-    summary{
-      cursor:pointer;
-      list-style:none;
-      display:flex;
-      align-items:flex-start;
-      justify-content:space-between;
-      gap:12px;
-      font-weight:800;
-      letter-spacing:-.2px;
-    }
-    summary::-webkit-details-marker{display:none}
-    .chev{
-      flex:0 0 auto;
-      width:28px;height:28px;border-radius:10px;
-      border:1px solid var(--border);
-      background:rgba(0,0,0,.22);
-      display:grid;place-items:center;
-      margin-top:1px;
-      transition:transform .15s ease;
-    }
-    details[open] .chev{transform:rotate(180deg)}
-    .ans{
-      margin-top:10px;
-      color:var(--muted);
-      font-size:14px;
-    }
-    .ans ul{margin:10px 0 0 18px}
-    .ans li{margin:6px 0}
+    .dot{width:10px;height:10px;border-radius:999px;margin-top:8px;flex:0 0 auto;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.12)}
+    .dot.amber{background:var(--warn);box-shadow:0 0 0 4px rgba(251,191,36,.14)}
+    .hi b{display:block;font-size:16px;margin-bottom:1px}
+    .hi span{color:var(--muted);font-size:15px}
 
-    .notice{
-      margin-top:14px;
+    .video{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);background:rgba(255,255,255,.04)}
+    .video::before{content:"";display:block;padding-top:56.25%}
+    .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-meta{
+      display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;
+      padding:12px 14px 14px;border-top:1px solid var(--border);background:rgba(0,0,0,.18)
+    }
+    .small{color:var(--muted);font-size:14px}
+
+    .status{margin-top:16px}
+    .status .asof{color:var(--muted);font-size:15px;margin:0 0 14px}
+    .facts{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+    .fact{
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.05);
+      border-radius:14px;padding:14px 16px;
+    }
+    .fact b{display:block;font-size:17px;margin-bottom:2px}
+    .fact span{color:var(--muted);font-size:16px}
+
+    .grid{
+      margin-top:16px;
+      display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+    }
+    .mini h3{margin:0 0 6px;font-size:17px;letter-spacing:-.2px}
+    .mini p{margin:0 0 8px;color:var(--muted);font-size:15px}
+
+    .contact{
+      margin-top:16px;
+      display:grid;grid-template-columns:1.05fr .95fr;gap:12px;align-items:stretch;
+    }
+    .field{
+      display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+      padding:12px;border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.05);
+      margin-top:10px;
+    }
+    .k{color:var(--muted);font-size:13px;min-width:86px}
+    .v{font-weight:800;font-size:16px;word-break:break-word}
+
+    .disclaimer{
+      margin-top:16px;
       border-left:4px solid rgba(251,191,36,.85);
       background:rgba(0,0,0,.18);
     }
-    .notice h2{margin:0 0 8px;font-size:18px;letter-spacing:-.3px}
-    .note{margin:0;color:var(--muted);font-size:13px}
-    .note ul{margin:10px 0 0 18px}
-    .note li{margin:6px 0}
 
-    footer{
-      margin-top:16px;
-      text-align:center;
-      color:rgba(234,240,255,.52);
-      font-size:12px;
-    }
+    footer{margin-top:18px;text-align:center;color:rgba(234,240,255,.6);font-size:13px}
 
-    @media (max-width:900px){
-      .topbar .right{display:none}
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      .actions{display:none}
     }
-  </style>
+  
+    details{border:1px solid var(--border);background:rgba(255,255,255,.05);border-radius:14px;padding:14px 16px;margin-top:10px}
+    summary{font-weight:800;font-size:17px;cursor:pointer}
+    details p{color:var(--muted);font-size:16px;margin:10px 0 2px}
+</style>
 </head>
-
 <body>
   <div class="wrap">
-    <header class="topbar" aria-label="Top navigation">
-      <div class="brand">
+    <header class="topbar">
+      <div class="brand" aria-label="Brand">
         <div class="logo" aria-hidden="true"></div>
         <div style="min-width:0">
-          <div class="t">Piety Token &amp; Pay-chain</div>
-          <div class="s">FAQ • Important Notices • Contact</div>
+          <div class="t">Piety (PTY) &amp; PayWithPiety</div>
+          <div class="s">Randy Anthony · Regional Manager, Eastern Region</div>
         </div>
       </div>
-
-      <div class="right" style="display:flex;gap:10px">
-        <a class="btn ghost" href="https://randyanthony.us/2026/" rel="noopener">Back to Opportunity</a>
-        <a class="btn primary" href="https://randyanthony.us/2026/#video" rel="noopener">Start by Watching the Video</a>
-      </div>
+      <nav class="actions" aria-label="Top actions">
+        <a class="btn ghost" href="https://randyanthony.us/2026/pietyindex.html" rel="noopener">Main Page</a>
+        <a class="btn primary" href="mailto:inbox@randyanthony.us?subject=Piety%20(PTY)%20%E2%80%94%20Send%20Me%20the%20Details">Ask Me for the Details</a>
+      </nav>
     </header>
+    <main>
 
-    <h1>FAQ &amp; Important Notices</h1>
-    <p class="lead">
-      This FAQ emphasizes utility and real-world usage. The project is positioned as a closed-loop, utility-focused digital asset
-      designed to operate inside an economic engine (payroll, debit cards, bill pay, vendor settlement, and participating experiences)—not as a hype-cycle vehicle.
-    </p>
-
-    <div class="stack">
-  <a class="btn primary" href="https://randyanthony.us/2026/#video" rel="noopener">
-    Start by Watching the Video
-  </a>
-  <a class="btn" href="https://randyanthony.us/2026/videos/" rel="noopener">
-    Watch More Videos
-  </a>
-  <a class="btn" href="https://pietytoken.io" target="_blank" rel="noopener">
-    Get the Free Wallet
-  </a>
-  <a class="btn" href="tel:+17047794913">
-    Call 704-779-4913
-  </a>
-</div>
-
-
-      <p class="lead" style="margin-top:12px;margin-bottom:0">
-        After you’re set up with the free wallet, email Randy for the investment brief and next steps.
-      </p>
-    </div>
-
-    <section class="faq" aria-label="Frequently asked questions">
-      <details>
-        <summary>
-          What is the Piety Token &amp; Pay-chain initiative?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          It’s a utility-focused digital asset concept designed to function inside a real-world economic system—supporting payroll flows,
-          debit card usage, bill payments, vendor settlement, and related participation experiences.
+      <section class="card pad status" aria-label="FAQ">
+        <h1 style="font-size:clamp(26px,3vw,38px);">Piety (PTY) — Questions, answered plainly</h1>
+        <p class="asof">Updated December 27, 2026, by Randy Anthony, Regional Manager, Eastern Region. Dated figures are company-stated as of the dates shown.</p>
+        <details><summary>What is Piety (PTY)?</summary><p>A fixed-supply commerce token inside a payment ecosystem. The build is payments first — PayWithPiety at participating businesses, with payroll, bill pay, checkout, and vendor settlement as the stated build-out — and the token is the unit that moves through it. It is positioned on utility and usage, not on chart speculation.</p></details><details><summary>What is the total supply?</summary><p>The company describes a hard-capped supply of 3,100,000,000 tokens, with only part intended to circulate. Treat supply figures as company-stated until you have reviewed the current terms in the package sheet.</p></details><details><summary>What is the token index, and what is it today?</summary><p>The index is the company's reference value for the token — not a market price and not a promise. It was shown at $0.7287 on December 18, 2026. It can move either way, and nothing guarantees it reaches $1.00 or any other figure.</p></details><details><summary>Is PayWithPiety actually live?</summary><p>Yes, as of December 2026. PayChain alpha testing completed, PayWithPiety Express beta followed, and the first official Piety Commerce Token transactions plus the first Business Affiliate were announced December 17, 2026. A business can onboard through Express in about 90 seconds. Acceptance is still early and limited — ask me where it can be spent today before you count on spending it anywhere specific.</p></details><details><summary>What is the CBF exchange, and when does it open?</summary><p>CBF Asset Fusion Exchange (formerly CBF Bank &amp; Trust), at cbfafx.com, is the company's exchange. Its official opening is January 20, 2027, with member accounts being set up ahead of that date. Until it opens, do not assume open-market trading, liquidity, or cash-out.</p></details><details><summary>What is the Ambassadors Club Fund?</summary><p>A stated fund paying 1% of qualifying Piety revenue to qualifying Founders — only once the PayChain is operational AND the Piety Index reaches $1.00. Both conditions matter. It is not current income, it is not guaranteed, and eligibility is governed by the applicable terms.</p></details><details><summary>How much does it cost to get in?</summary><p>Package levels and pricing change as stages advance, so I do not quote them from memory. Email me and I will send the current sheet with exact levels so you can run your own numbers before deciding anything.</p></details><details><summary>Can I cash out or spend what I hold?</summary><p>Commerce-token balances are stated as spendable through PayWithPiety where accepted; other holdings may be restricted under their package terms. Cash-out routes and limits are governed by those terms and by the exchange once it opens. Get the current terms in writing before you buy — I will point you to them.</p></details><details><summary>Is this financial advice or a guarantee of returns?</summary><p>No. Nothing here is financial, investment, legal, or tax advice, and no outcome or return is guaranteed. Digital assets can be volatile and can go to zero. Anyone who tells you a token price “can only go up” is selling you something.</p></details><details><summary>What about regulation and jurisdiction?</summary><p>The token is described as a utility token within a private membership ecosystem. Access may be restricted in certain jurisdictions, and private membership does not place anyone outside applicable law. It is each participant's responsibility to comply with local laws before acquiring or using any tokens or services.</p></details><details><summary>What risks should I understand?</summary><p>Substantial risk, including possible loss of all value. This is early-stage: the exchange is not open yet, merchant acceptance is limited, the fund's conditions are unmet, and execution, counterparties, and evolving regulation can all change outcomes. There is no promise of liquidity, listing, or price appreciation.</p></details><details><summary>How do I start if I'm interested?</summary><p>Talk to me first — before opening any account. Watch the 76-second video on the main page, read “Where things stand,” then email inbox@randyanthony.us or call 704-779-4913. I will send the current package sheet, answer questions directly, and walk you through setup myself if it fits.</p></details>
+        <div class="pillrow" style="margin-top:16px">
+          <a class="btn primary" href="mailto:inbox@randyanthony.us?subject=Piety%20(PTY)%20%E2%80%94%20Send%20Me%20the%20Details">Ask Me for the Details</a>
+          <a class="btn" href="https://randyanthony.us/2026/pietyindex.html" rel="noopener">Back to the Main Page</a>
         </div>
-      </details>
+      </section>
 
-      <details>
-        <summary>
-          What is the total supply?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          The project describes a hard-capped, minted supply of <b>3,100,000,000</b> tokens, with a limited float intended for early phase visibility and discovery.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          What is the core utility?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          The stated primary utility is to power an engine that includes:
-          <ul>
-            <li>Payroll activity (native demand tied to payroll flows)</li>
-            <li>Debit card activity</li>
-            <li>Bill pay</li>
-            <li>Vendor settlement</li>
-            <li>Participation experiences inside the broader ecosystem</li>
-          </ul>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          Why emphasize “utility” versus speculation?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          The messaging emphasizes real-world usage and a closed-loop design—meaning value is intended to be driven by economic throughput
-          (e.g., payroll conversion and settlement) rather than hype cycles.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          Will the token always be broadly available on public markets?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          The public-market phase is described as an early visibility/verification period. Over time, the intent is for most transactional volume
-          to route through a private exchange environment to support payroll, debit cards, and bill pay operations. Availability can depend on
-          liquidity, demand, and regulatory considerations.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          Is this financial advice or a guarantee of returns?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          No. Nothing on this page is financial, investment, legal, or tax advice—and no outcome or return is guaranteed. Digital assets can be volatile and can go to zero.
-          You should do your own research and consult qualified independent advisors before making any decision.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          What about regulatory status and jurisdiction limits?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          The token is described as a utility token within a private membership ecosystem. Access may be restricted in certain jurisdictions.
-          It is each participant’s responsibility to comply with applicable local laws before acquiring or using any tokens or services.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          What risks should I understand?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          Digital assets involve substantial risk, including possible loss of all value. The initiative is described as early-stage and may rely on smart contracts,
-          external markets, counterparties, operational execution, and evolving regulatory frameworks. There is no promise of liquidity, listing, or price appreciation.
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          How do I start if I’m interested?
-          <span class="chev" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="ans">
-          Start with the overview video, then get the free wallet onboarding:
-          <ul>
-            <li><a href="https://randyanthony.us/2026/#video" rel="noopener"><b>Start by watching the video</b></a></li>
-            <li><a href="https://pietytoken.io" target="_blank" rel="noopener"><b>Get the free wallet</b></a></li>
-            <li>Then email Randy to request the investment brief and schedule a follow-up call.</li>
-          </ul>
-        </div>
-      </details>
-    </section>
-
-    <section class="card pad notice" aria-label="Important notices">
-      <h2>Important Notices &amp; Risk Disclosure</h2>
-      <p class="note">
-        This page is for informational purposes only and does not constitute an offer to sell or a solicitation to buy any security, token, or financial product.
-        Any participation may be subject to legal, regulatory, and jurisdictional requirements.
-      </p>
-      <div class="note">
-        <ul>
-          <li>Nothing here is financial, legal, tax, or investment advice.</li>
-          <li>Digital assets can lose value rapidly, including total loss.</li>
-          <li>Forward-looking statements are uncertain; actual outcomes may differ materially.</li>
-          <li>Do your own due diligence and consult qualified independent advisors.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="card pad" aria-label="Contact">
-      <h2 style="margin:0 0 10px;font-size:18px;letter-spacing:-.3px;">Contact</h2>
-      <p class="lead" style="margin-bottom:8px">Randy Anthony — direct outreach for the brief, roadmap, and next steps.</p>
-
-      <div style="display:grid;gap:10px">
-        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-          <span style="color:var(--muted);font-size:12px;min-width:70px">Email</span>
-          <a class="btn" href="mailto:inbox@randyanthony.us?subject=Piety%20Token%20%26%20Pay-chain%20%E2%80%94%20FAQ%20Question">inbox@randyanthony.us</a>
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-          <span style="color:var(--muted);font-size:12px;min-width:70px">Phone</span>
-          <a class="btn" href="tel:+17047794913">704-779-4913</a>
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-          <span style="color:var(--muted);font-size:12px;min-width:70px">Wallet</span>
-          <a class="btn primary" href="https://pietytoken.io" target="_blank" rel="noopener">Get the Free Wallet</a>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      © <span id="year"></span> Randy Anthony · <a href="mailto:inbox@randyanthony.us">inbox@randyanthony.us</a> · <a href="tel:+17047794913">704-779-4913</a>
-    </footer>
+      <section class="card pad disclaimer" aria-label="Legal disclaimer">
+        <h2 style="font-size:20px;">Legal Disclaimer</h2>
+        <p class="lead" style="margin:0;color:var(--muted);font-size:15px;">
+          This page is for general informational purposes only. It does not constitute an offer to sell or a solicitation of an offer
+          to buy any security, token, or financial product, nor does it provide legal, tax, or investment advice. Index and reference
+          values are company-stated figures, not market prices, and no return, liquidity, or conversion is guaranteed. Digital assets
+          involve substantial risk, including the possibility of total loss. Do your own due diligence and consult qualified advisors.
+          Participation may be subject to eligibility, legal, regulatory, and jurisdictional requirements.
+        </p>
+      </section>
+      <footer>
+        © <span id="year"></span> Randy Anthony · Regional Manager, Eastern Region · <a href="mailto:inbox@randyanthony.us">inbox@randyanthony.us</a> · <a href="tel:+17047794913">704-779-4913</a>
+      </footer>
+    </main>
   </div>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
